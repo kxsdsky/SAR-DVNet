@@ -1,0 +1,65 @@
+{
+  "source": "Sections 5.2, 5.3 and 6.1",
+  "nms_iou": 0.60,
+  "validation_budget_events_h": 6.0,
+  "views": {
+    "aerial": {
+      "fps": 25,
+      "primary_minutes": 100,
+      "supplementary_minutes": 200,
+      "score": 0.42,
+      "validation_far": 5.4,
+      "rtmdet_tiny_score": 0.36
+    },
+    "surface": {
+      "fps": 30,
+      "primary_minutes": 75,
+      "supplementary_minutes": 225,
+      "score": 0.45,
+      "validation_far": 5.8,
+      "rtmdet_tiny_score": 0.38
+    }
+  },
+  "association": {
+    "min_iou": 0.30,
+    "max_center_distance_diagonals": 0.5,
+    "start_frames": 3,
+    "end_frames": 5
+  },
+  "score_sweep": {
+    "minimum": 0.05,
+    "maximum": 0.8,
+    "step": 0.01
+  },
+  "ap_iou_thresholds": [
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95
+  ],
+  "person_recall": {
+    "aggregation": "unweighted trajectory mean",
+    "match_iou": 0.50,
+    "match_iou_source": "Section 5.2",
+    "matching": "Within each frame, match post-NMS Person detections to valid Person boxes one-to-one in descending score order. Exclude ignore regions. Accept IoU at or above match_iou.",
+    "score_comparison": "at or above the validation-selected threshold"
+  },
+  "far_event": {
+    "trigger": "strictly above score",
+    "end": "strictly below score or missing",
+    "tie_convention": "Equality interrupts both runs and preserves an active event."
+  },
+  "surface_confirmation": {
+    "scope": "SAR-DVNet surface detections (Sections 4.2 and 6.1)",
+    "minimum_score_inclusive": 0.45,
+    "trace_px2_exclusive": 4.0,
+    "minimum_duration_s": 3
+  },
+  "rtmdet_tiny_score_scope": "Table 2, Figure 4 and both frame-by-frame RTMDet-Tiny configurations in Section 6.1 (Table 7) use the same validation-selected thresholds."
+}

@@ -1,0 +1,4 @@
+method,acquisition_s,entry_s,confirmation_start_s,confirmation_end_s,held_s,termination_s
+UAV-assisted,38,140,141,144.5,8.5,153
+UAV-assisted,47,178,179,182.5,4,186.5
+USV only,,,,,0,600

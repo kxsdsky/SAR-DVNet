@@ -1,0 +1,41 @@
+{
+  "source": "Section 6.3 and Table 8",
+  "observed_link": {
+    "sorties": 96,
+    "one_way_mean_ms": 14.3,
+    "one_way_p50_ms": 12.8,
+    "one_way_p95_ms": 26.4,
+    "packet_loss_percent": 0.8
+  },
+  "hil": {
+    "paired_per_condition": 40,
+    "rates_hz": [
+      25,
+      5
+    ],
+    "conditions": [
+      "normal",
+      "moderate",
+      "severe"
+    ]
+  },
+  "impairments": {
+    "moderate": {
+      "mean_delay_ms": 250,
+      "jitter_ms": 120,
+      "loss_percent": 10
+    },
+    "severe": {
+      "mean_delay_ms": 800,
+      "jitter_ms": 400,
+      "loss_percent": 30
+    }
+  },
+  "simulated_replays": {
+    "moderate_hz": 25,
+    "severe_hz": 5,
+    "loss_model": "Gilbert–Elliott",
+    "jitter_model": "shifted gamma",
+    "paired_per_condition": 1200
+  }
+}

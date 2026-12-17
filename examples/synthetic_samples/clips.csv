@@ -1,0 +1,15 @@
+clip,view,sortie,trajectories,sync,sea_state,frames,cohort
+A01,aerial,X01,T01|T02,G1,2,20,primary
+A02,aerial,X01,T02,G1,2,20,primary
+S01,surface,Y01,U01,G1,2,40,primary
+A03,aerial,X02,T03,,3,20,primary
+A04,aerial,X03,T03,,3,20,primary
+S02,surface,Y02,U02,,3,40,primary
+A05,aerial,X04,T04,G2,2,5,primary
+S03,surface,Y03,U03,G2,2,5,primary
+A06,aerial,X05,T05,G3,3,5,primary
+S04,surface,Y04,U04,G3,3,5,primary
+A07,aerial,X06,T06,G4,2,5,primary
+S05,surface,Y05,U05,G4,2,5,primary
+A08,aerial,X07,T07,G5,3,5,primary
+S06,surface,Y06,U06,G5,3,5,primary

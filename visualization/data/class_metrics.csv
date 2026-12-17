@@ -1,0 +1,3 @@
+view,map50_sd_pp,person_ap50_pct,person_ap50_sd_pp,person_ap75_pct,person_ap75_sd_pp,person_ap50_95_pct,person_ap50_95_sd_pp,craft_ap50_pct,craft_ap50_sd_pp,vessel_ap50_pct,vessel_ap50_sd_pp,person_recall_sd_pp,shared_person_recall_sd_pp,far_sd_per_h,median_count_poisson95_low_per_h,median_count_poisson95_high_per_h
+aerial,0.3,79.4,0.3,22.4,0.4,33.6,0.2,77.4,0.4,89.6,0.3,0.5,0.4,0.20,2.1,5.7
+surface,0.4,70.5,0.4,32.2,0.3,35.1,0.2,79.8,0.4,92.0,0.3,0.6,0.5,0.20,3.1,7.1

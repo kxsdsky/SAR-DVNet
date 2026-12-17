@@ -1,0 +1,41 @@
+{
+  "source": "Sections 2, 5.2 and 6.3",
+  "platform": "JetPack 6.0",
+  "runtime": "TensorRT",
+  "precision": "FP16",
+  "batch": 1,
+  "input_hw": [
+    640,
+    640
+  ],
+  "warmup_frames": 500,
+  "timing_minutes": 10,
+  "timing_scope": "preprocessing through NMS",
+  "gflops": 6.2,
+  "views": {
+    "aerial": {
+      "device": "Jetson Orin Nano",
+      "p50_ms": 21.6,
+      "p95_ms": 28.2,
+      "deadline_ms": 40,
+      "fps": 38.6,
+      "power_w": 12.3,
+      "memory_gb": 2.12
+    },
+    "surface": {
+      "device": "Jetson Orin NX",
+      "p50_ms": 18.3,
+      "p95_ms": 23.9,
+      "deadline_ms": 33.3,
+      "fps": 46.1,
+      "power_w": 17.6,
+      "memory_gb": 2.36
+    }
+  },
+  "report": {
+    "payload_bytes": 48,
+    "datagram_bytes": 88,
+    "rate_hz": 25,
+    "transport": "MAVLink v2/UDP/IPv4"
+  }
+}

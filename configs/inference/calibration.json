@@ -1,0 +1,87 @@
+{
+  "source": "Sections 3.4 and 5.6",
+  "coordinates": "original undistorted pixels",
+  "strides": [
+    8,
+    16,
+    32
+  ],
+  "floor_px2": 0.25,
+  "views": {
+    "aerial": {
+      "validation_person_frames": 1485,
+      "bias_px": [
+        0.18,
+        -0.34
+      ],
+      "kappa": [
+        1.18,
+        1.24,
+        1.31
+      ],
+      "sigma0_px2": [
+        [
+          0.42,
+          -0.032
+        ],
+        [
+          -0.032,
+          0.38
+        ]
+      ]
+    },
+    "surface": {
+      "validation_person_frames": 161,
+      "bias_px": [
+        0.21,
+        -0.46
+      ],
+      "kappa": [
+        1.22,
+        1.29,
+        1.37
+      ],
+      "sigma0_px2": [
+        [
+          0.51,
+          0.054
+        ],
+        [
+          0.054,
+          0.64
+        ]
+      ]
+    }
+  },
+  "nominal_percent": [
+    20,
+    50,
+    68,
+    80,
+    90,
+    95,
+    99
+  ],
+  "validation_acf": {
+    "lag_s": 0.04,
+    "rho": 0.41,
+    "trajectories": 10
+  },
+  "coverage_bootstrap_replicates": 2000,
+  "energy_score_samples": 1000,
+  "reference_energy_score": {
+    "draws_per_match": 1000,
+    "pairing": "disjoint halves",
+    "pairing_source": "reference implementation choice"
+  },
+  "reported_matches": {
+    "image": {
+      "common": 1436,
+      "eligible": 1880
+    },
+    "sea": {
+      "common": 1412,
+      "eligible": 1824
+    }
+  }
+}

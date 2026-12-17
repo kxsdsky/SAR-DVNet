@@ -1,0 +1,102 @@
+{
+  "source": "Sections 4 and 6",
+  "simulation": {
+    "sea_states": [
+      2,
+      3,
+      4
+    ],
+    "initial_distance_m": [
+      300,
+      600,
+      900,
+      1200
+    ],
+    "paired_per_cell": 100,
+    "control_hz": 20,
+    "integration_s": 0.01,
+    "waves": "directional JONSWAP",
+    "wave_comparator": "Pierson–Moskowitz",
+    "drift": "Leeway",
+    "vessel": "Fossen",
+    "optical_models": [
+      "Cox–Munk",
+      "Monahan"
+    ]
+  },
+  "manikin_trials": {
+    "days": 6,
+    "blocks_per_day": 4,
+    "configurations_per_block": 4,
+    "sea_states": [
+      2,
+      3
+    ],
+    "posture_color_conditions": 3,
+    "initial_distance_m": [
+      250,
+      380,
+      520,
+      650
+    ],
+    "order": "balanced Williams Latin square"
+  },
+  "measurement": {
+    "visible_height_m": 0.18,
+    "min_grazing_deg": 10,
+    "angular_sd_deg": [
+      0.08,
+      0.08,
+      0.15
+    ],
+    "horizontal_rtk_sd_m": 0.02,
+    "vertical_rtk_sd_m": 0.04,
+    "sync_sd_ms": 1.8,
+    "elevation_sd_m": {
+      "2": 0.12,
+      "3": 0.18
+    }
+  },
+  "filter": {
+    "drift_decay_per_s": 0.02,
+    "process_intensity_m2_s3": {
+      "2": 0.08,
+      "3": 0.18,
+      "4": 0.18
+    },
+    "association_m_of_n": [
+      3,
+      5
+    ],
+    "history_s": 2,
+    "max_age_s": 1.5,
+    "max_nis": 9.21,
+    "r95_max_m": 5
+  },
+  "task": {
+    "deadline_s": 600,
+    "lock_duration_s": 3,
+    "transition_m": 15,
+    "lead_s": 2,
+    "stand_off_m": 3,
+    "transit_m_s": 5,
+    "terminal_m_s": 0.5,
+    "surface_trace_limit_px2": 4,
+    "confirmation_s": 3,
+    "hold_s": 8
+  },
+  "reference_replay": {
+    "observation_age": "decision_s - exposure_s",
+    "immediate_decision": "decision_s = arrival_s only when processing is immediate"
+  },
+  "trial_scoring": {
+    "failure_s": 600,
+    "success_endpoint": "end of vessel-camera confirmation",
+    "failure_endpoint": "actual termination",
+    "usv_only_ttff": null,
+    "paired_transition_entries": {
+      "simulation": 1053,
+      "sea": 20
+    }
+  }
+}

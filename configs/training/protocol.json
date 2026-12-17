@@ -1,0 +1,81 @@
+{
+  "source": "Sections 3 and 5.1–5.2",
+  "classes": [
+    "Person",
+    "Craft",
+    "Vessel"
+  ],
+  "views": [
+    "aerial",
+    "surface"
+  ],
+  "stages": [
+    "aerial",
+    "surface_finetune_from_aerial"
+  ],
+  "shared_control": "Pooled views with matched per-view cumulative image counts and augmentations",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "epochs_per_stage": 300,
+  "reported_framework": "PyTorch 2.5",
+  "reported_device": "RTX 3080, 16 GB",
+  "input": {
+    "letterbox_hw": [
+      640,
+      640
+    ],
+    "color": "RGB",
+    "normalized": true,
+    "horizontal_flip_probability": 0.5,
+    "brightness_perturbation": 0.4
+  },
+  "optimizer": {
+    "name": "SGD",
+    "batch_size": 32,
+    "weight_decay": 0.0005,
+    "warmup_epochs": 3,
+    "post_warmup_schedule": "linear",
+    "lr_start": 0.01,
+    "lr_end": 0.0001
+  },
+  "architecture": {
+    "pyramid_channels": [
+      128,
+      256,
+      512
+    ],
+    "neck_channels": 128,
+    "strides": [
+      8,
+      16,
+      32
+    ],
+    "attention_heads": 8,
+    "attention_channels": 256,
+    "ffn_channels": 512,
+    "kv_stride": 4,
+    "relation_hidden": 64,
+    "alignment": "bilinear, half-pixel centers, reflection padding",
+    "top_down_ratio": 2,
+    "bottom_up_ratio": 1,
+    "lqe_hidden": 64,
+    "lqe_top_k": 4,
+    "bins_per_edge": 16
+  },
+  "assignment": {
+    "name": "TAL",
+    "candidates": 10,
+    "class_exponent": 0.5,
+    "iou_exponent": 6
+  },
+  "loss": {
+    "qfl_weight": 1,
+    "qfl_exponent": 2,
+    "ciou_weight": 2,
+    "dfl_weight": 0.25,
+    "detach_target_iou": true
+  }
+}

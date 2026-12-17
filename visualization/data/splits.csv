@@ -1,0 +1,7 @@
+view,subset,sorties,clips,frames,person_frames,trajectories
+aerial,train,20,48,12549,11894,76
+aerial,validation,2,6,1569,1485,10
+aerial,test,2,6,1569,1486,10
+surface,train,16,40,9622,1288,18
+surface,validation,2,5,1202,161,3
+surface,test,2,5,1202,161,3

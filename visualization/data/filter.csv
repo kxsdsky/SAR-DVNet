@@ -1,0 +1,4 @@
+inflation,pre_nis,pre_p95_pct,post_nis,post_p95_pct,accepted_pct,rmse_m,sd_m,observations,held_out_trajectories
+None,3.18,81.4,2.74,85.6,89.6,1.14,0.04,36240,10
+Exponential,2.24,92.6,2.06,94.4,96.7,0.96,0.03,36240,10
+Empirical ACF,2.18,93.1,2.02,94.8,97.0,0.95,0.03,36240,10

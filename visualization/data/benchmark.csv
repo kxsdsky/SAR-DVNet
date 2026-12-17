@@ -1,0 +1,3 @@
+view,sorties,clips,frames,person_frames,trajectories,raw_min,trimmed_min,nominal_annotated_min,total_boxes,person_boxes,craft_boxes,vessel_boxes,primary_far_min,supplementary_far_min,supplementary_sorties,supplementary_person_trajectories,supplementary_person_frames,pooled_sorties,pooled_person_trajectories,pooled_person_frames
+aerial,24,60,15687,14865,96,218.0,168.0,130.7,107335,76443,10700,20192,100,200,4,12,,6,22,
+surface,20,50,12026,1610,24,165.0,138.0,100.2,16388,1666,3428,11294,75,225,4,9,486,6,12,647

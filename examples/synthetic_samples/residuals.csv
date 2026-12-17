@@ -1,0 +1,11 @@
+space,method,ex,ey,xx,xy,yy
+image,Synthetic,0.1,-0.2,1,0,1
+image,Synthetic,0.5,1,1.1,0.1,1.2
+image,Synthetic,1.5,0.2,1,0,1
+image,Synthetic,2.1,0.3,1,0,1
+image,Synthetic,-3,1,1,0,1
+sea,Synthetic,0.1,0,0.5,0,0.5
+sea,Synthetic,0.8,-0.5,0.4,0.01,0.6
+sea,Synthetic,-0.4,0.2,0.4,0,0.4
+sea,Synthetic,0.7,0.1,0.5,0,0.6
+sea,Synthetic,1.6,0.2,0.5,0,0.5

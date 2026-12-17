@@ -1,0 +1,6 @@
+method,view,far_per_h,person_recall_pct
+SAR-DVNet,aerial,6,77.8
+YoloOW,aerial,6,73.8
+YoloOW,surface,6,61.3
+Enhanced YOLO11-N,aerial,6,72.3
+Enhanced YOLO11-N,surface,6,59.6

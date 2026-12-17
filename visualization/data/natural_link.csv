@@ -1,0 +1,2 @@
+sorties,one_way_mean_ms,one_way_p50_ms,one_way_p95_ms,loss_pct,sync_residual_ms,exposure_to_filter_p50_ms,exposure_to_filter_p95_ms,exposure_to_rudder_p50_ms,exposure_to_rudder_p95_ms
+96,14.3,12.8,26.4,0.8,1.8,43.1,56.2,45.5,61.8

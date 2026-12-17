@@ -1,0 +1,6 @@
+# Numerical evaluation, aggregate checks and dataset tools
+numpy>=1.24
+# Core modules and the synthetic forward/backward example
+torch>=2.5
+# Optional when running just the numerical checks
+matplotlib>=3.7
